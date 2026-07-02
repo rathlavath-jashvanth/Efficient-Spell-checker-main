@@ -55,10 +55,10 @@ Did you mean these instead of structue
 struct structure structures structured
 
 # Contributed by:
-NEHA DAHIRE,
+Rathlavath Jashvanth,
 
-HEMLATA GAUTAM,
+Amrutha KP,
 
-SMRITI GUPTA
+
 
 
